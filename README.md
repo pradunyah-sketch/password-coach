@@ -39,4 +39,4 @@ Test only your own passwords and the practice files. The tool never prints, save
 
 ## What this project taught me
 
-While working on this project, I learned that adding symbols and numbers doesn't always make a password strong. even a password that looks complicated can be easy to guess if it contains common words. I also learned how to work with Python and understood more about how password strength is checked. The most challenging part for me was setting up the project and placing the code correctly. In the future, I would like to improve it by adding a larger word list to make the password strength estimates more accurate.
+While working on this project, I learned that adding symbols and numbers doesn't always make a password strong. Even a password that looks complicated can be easy to guess if it contains common words. I also learned how to work with Python and understood more about how password strength is checked. The most challenging part for me was setting up the project and placing the code correctly. In the future, I would like to improve it by adding a larger word list to make the password strength estimates more accurate.
